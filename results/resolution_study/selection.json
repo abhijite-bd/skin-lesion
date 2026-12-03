@@ -1,0 +1,11 @@
+{
+  "rule": "max validation balanced accuracy (TTA); ties < 0.005 -> cheaper config",
+  "validation_balanced_accuracy": {
+    "effb0_224": 0.7272,
+    "effb0_320": 0.7597,
+    "effb0_384": 0.7859,
+    "effb0_448": 0.8144,
+    "effb3_300": 0.6959
+  },
+  "selected": "effb0_448"
+}

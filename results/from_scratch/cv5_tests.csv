@@ -1,0 +1,13 @@
+comparison,metric,n_folds,mean_diff,paired_t_p,wilcoxon_p,n_images,a_right_b_wrong,a_wrong_b_right,p_value
+stacking_ensemble vs cnn_se_sk,accuracy,5,-0.029572330654088617,0.0026974568758214267,0.0625,,,,
+stacking_ensemble vs cnn_se_sk,macro_f1,5,-0.013812508023779747,0.3259927511218331,0.4375,,,,
+stacking_ensemble vs mobilenetv3_se,accuracy,5,0.03362393707809726,0.05555656332875147,0.125,,,,
+stacking_ensemble vs mobilenetv3_se,macro_f1,5,0.06847617367450196,0.0006933945625003363,0.0625,,,,
+stacking_ensemble vs efficientnet_cbam,accuracy,5,0.012430521593368549,0.1266334654311473,0.125,,,,
+stacking_ensemble vs efficientnet_cbam,macro_f1,5,0.04527499573802023,0.03276220832266048,0.0625,,,,
+stacking_ensemble vs soft_voting,accuracy,5,-0.02250427318658319,0.010011194398814508,0.0625,,,,
+stacking_ensemble vs soft_voting,macro_f1,5,-0.003303804911975461,0.5106667672223743,0.4375,,,,
+stacking_ensemble vs cnn_se_sk,pooled McNemar (all CV test images),5,,,,10015.0,374.0,670.0,3.861846021591646e-20
+stacking_ensemble vs mobilenetv3_se,pooled McNemar (all CV test images),5,,,,10015.0,762.0,424.0,6.670732424075846e-23
+stacking_ensemble vs efficientnet_cbam,pooled McNemar (all CV test images),5,,,,10015.0,712.0,588.0,0.0006407770390547843
+stacking_ensemble vs soft_voting,pooled McNemar (all CV test images),5,,,,10015.0,213.0,438.0,7.405300719840215e-19

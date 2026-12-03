@@ -1,0 +1,5 @@
+resolution,branch,comparison,a_right_b_wrong,a_wrong_b_right,p_value
+64,efficientnet,cbam vs none,164,83,2.824845198920228e-07
+64,efficientnet,cbam vs se,175,75,2.2104655145232685e-10
+64,cnn,se_sk vs none,82,119,0.010926428593989462
+64,mobilenetv3,se vs none,126,112,0.39946475091167405

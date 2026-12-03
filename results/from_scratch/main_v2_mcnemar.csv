@@ -1,0 +1,13 @@
+resolution,comparison,a_right_b_wrong,a_wrong_b_right,p_value
+32,stacking_ensemble vs cnn_se_sk,42,132,4.960971192606209e-12
+32,stacking_ensemble vs mobilenetv3_se,96,76,0.14719624433825082
+32,stacking_ensemble vs efficientnet_cbam,101,79,0.11727865310746043
+32,stacking_ensemble vs soft_voting,21,93,5.312398934140967e-12
+64,stacking_ensemble vs cnn_se_sk,29,112,1.044256296155224e-12
+64,stacking_ensemble vs mobilenetv3_se,96,50,0.00017503283959185124
+64,stacking_ensemble vs efficientnet_cbam,143,64,4.093516074207842e-08
+64,stacking_ensemble vs soft_voting,17,56,5.268675318129165e-06
+96,stacking_ensemble vs cnn_se_sk,41,88,4.270200183798431e-05
+96,stacking_ensemble vs mobilenetv3_se,73,55,0.1326248013249821
+96,stacking_ensemble vs efficientnet_cbam,69,76,0.6184454660388145
+96,stacking_ensemble vs soft_voting,17,56,5.268675318129165e-06

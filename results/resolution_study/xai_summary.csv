@@ -1,0 +1,3 @@
+config,n_masked,energy_in_mask_mean,mask_area_mean (chance),energy_to_area_ratio,pointing_game_hit_rate,energy_in_mask_correct,energy_in_mask_incorrect,deletion_auc_gradcam,deletion_auc_random,deletion_n
+effb0_224,1437,0.5164,0.2633,1.961,0.9617,0.5066,0.5563,0.4905,0.6032,300
+effb0_320,1437,0.5877,0.2633,2.232,0.9624,0.5705,0.6643,0.4448,0.5616,300

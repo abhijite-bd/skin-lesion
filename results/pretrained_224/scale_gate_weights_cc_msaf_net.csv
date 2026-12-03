@@ -1,0 +1,15 @@
+set,true_class,w_stride8,w_stride16,w_stride32
+ham10000_test,akiec,0.0,0.0384,0.9615
+ham10000_test,bcc,0.0002,0.0129,0.9869
+ham10000_test,bkl,0.0002,0.0456,0.9542
+ham10000_test,df,0.0,0.0123,0.9877
+ham10000_test,mel,1e-04,0.0788,0.9211
+ham10000_test,nv,0.0003,0.0613,0.9384
+ham10000_test,vasc,0.0,0.001,0.999
+isic2019_external,akiec,1e-04,0.0393,0.9606
+isic2019_external,bcc,1e-04,0.0232,0.9767
+isic2019_external,bkl,1e-04,0.0556,0.9443
+isic2019_external,df,0.0002,0.0328,0.9669
+isic2019_external,mel,1e-04,0.0718,0.9281
+isic2019_external,nv,0.0002,0.0973,0.9024
+isic2019_external,vasc,0.0,0.0087,0.9912

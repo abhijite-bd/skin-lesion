@@ -1,0 +1,6 @@
+model,accuracy_mean,accuracy_std,balanced_accuracy_mean,balanced_accuracy_std,macro_f1_mean,macro_f1_std,weighted_f1_mean,weighted_f1_std,macro_auc_ovr_mean,macro_auc_ovr_std,n_folds
+cnn_se_sk,0.691,0.0087,0.602,0.0356,0.5284,0.0307,0.7137,0.0072,0.9155,0.0068,5
+efficientnet_cbam,0.649,0.0114,0.5393,0.0311,0.4693,0.0337,0.679,0.0117,0.8933,0.012,5
+mobilenetv3_se,0.6278,0.0331,0.5366,0.029,0.4461,0.0262,0.6622,0.0258,0.8939,0.0081,5
+soft_voting,0.6839,0.0118,0.5914,0.0202,0.5179,0.0166,0.7092,0.0073,0.9184,0.0028,5
+stacking_ensemble,0.6614,0.0092,0.6109,0.0306,0.5146,0.0236,0.6936,0.0054,0.9028,0.0081,5

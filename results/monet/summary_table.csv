@@ -1,0 +1,3 @@
+model,eval_set,n_images,accuracy,accuracy_ci95,balanced_accuracy,balanced_accuracy_ci95,macro_f1,macro_f1_ci95,macro_auc_ovr,mean_max_prob,recall_akiec,recall_bcc,recall_bkl,recall_df,recall_mel,recall_nv,recall_vasc
+monet_linear_probe,ham10000_test,1441,0.7641,0.7432-0.7856,0.7611,0.7061-0.8086,0.6602,0.6148-0.7002,0.9569,0.7966,0.6176,0.7416,0.7202,0.7778,0.6849,0.7854,1.0
+monet_linear_probe,isic2019_external,14885,0.4781,0.4701-0.4857,0.3715,0.3534-0.3904,0.3403,0.3248-0.3556,0.7915,0.7486,0.1275,0.34,0.5134,0.3065,0.144,0.7634,0.4054

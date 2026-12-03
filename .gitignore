@@ -1,0 +1,7 @@
+*.zip
+*.h5
+*.keras
+*.npz
+__pycache__/
+.ipynb_checkpoints/
+outputs_*/

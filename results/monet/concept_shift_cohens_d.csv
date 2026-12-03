@@ -1,0 +1,65 @@
+source_vs_HAM10000,concept,cohens_d
+BCN,pigment network,-0.77
+BCN,dots and globules,-0.889
+BCN,streaks,-0.682
+BCN,blue-white veil,0.196
+BCN,regression structures,-0.881
+BCN,vascular structures,-0.618
+BCN,milia-like cysts,0.373
+BCN,ulceration,1.019
+BCN,scale,-0.252
+BCN,erythema,-0.001
+BCN,hair,0.044
+BCN,ruler marks,-0.901
+BCN,ink markings,-0.948
+BCN,air bubbles,-0.151
+BCN,dark corners,-0.411
+BCN,skin-colored lesion,0.61
+MSK (downsampled),pigment network,-0.472
+MSK (downsampled),dots and globules,-0.326
+MSK (downsampled),streaks,-0.197
+MSK (downsampled),blue-white veil,0.092
+MSK (downsampled),regression structures,-0.274
+MSK (downsampled),vascular structures,-0.543
+MSK (downsampled),milia-like cysts,0.58
+MSK (downsampled),ulceration,0.259
+MSK (downsampled),scale,0.265
+MSK (downsampled),erythema,-0.704
+MSK (downsampled),hair,-0.228
+MSK (downsampled),ruler marks,0.056
+MSK (downsampled),ink markings,-0.237
+MSK (downsampled),air bubbles,0.031
+MSK (downsampled),dark corners,-0.219
+MSK (downsampled),skin-colored lesion,0.689
+unknown,pigment network,0.283
+unknown,dots and globules,0.274
+unknown,streaks,0.425
+unknown,blue-white veil,0.185
+unknown,regression structures,0.576
+unknown,vascular structures,-0.642
+unknown,milia-like cysts,0.183
+unknown,ulceration,-0.322
+unknown,scale,0.133
+unknown,erythema,-1.155
+unknown,hair,0.285
+unknown,ruler marks,0.203
+unknown,ink markings,0.241
+unknown,air bubbles,-0.153
+unknown,dark corners,0.224
+unknown,skin-colored lesion,0.387
+external: misclassified vs correct,pigment network,-0.442
+external: misclassified vs correct,dots and globules,-0.504
+external: misclassified vs correct,streaks,-0.431
+external: misclassified vs correct,blue-white veil,-0.049
+external: misclassified vs correct,regression structures,-0.258
+external: misclassified vs correct,vascular structures,0.422
+external: misclassified vs correct,milia-like cysts,0.074
+external: misclassified vs correct,ulceration,0.449
+external: misclassified vs correct,scale,-0.15
+external: misclassified vs correct,erythema,0.347
+external: misclassified vs correct,hair,-0.144
+external: misclassified vs correct,ruler marks,-0.469
+external: misclassified vs correct,ink markings,-0.535
+external: misclassified vs correct,air bubbles,0.012
+external: misclassified vs correct,dark corners,-0.337
+external: misclassified vs correct,skin-colored lesion,-0.179

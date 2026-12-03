@@ -1,0 +1,16 @@
+resolution,model,ham_test_acc_recomputed,ham_test_acc_reported_main_v2,abs_diff
+32,cnn_se_sk,0.6905,0.6905,0.0
+32,mobilenetv3_se,0.6142,0.6142,0.0
+32,efficientnet_cbam,0.6128,0.6128,0.0
+32,soft_voting,0.678,0.678,0.0
+32,stacking_ensemble,0.628,0.628,0.0
+64,cnn_se_sk,0.7092,0.7092,0.0
+64,mobilenetv3_se,0.6197,0.6197,0.0
+64,efficientnet_cbam,0.5968,0.5968,0.0
+64,soft_voting,0.6787,0.6787,0.0
+64,stacking_ensemble,0.6516,0.6516,0.0
+96,cnn_se_sk,0.6718,0.6718,0.0
+96,mobilenetv3_se,0.6266,0.6266,0.0
+96,efficientnet_cbam,0.644,0.644,0.0
+96,soft_voting,0.6662,0.6662,0.0
+96,stacking_ensemble,0.6391,0.6391,0.0

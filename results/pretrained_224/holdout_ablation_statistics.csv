@@ -1,0 +1,11 @@
+eval_set,A,B,isolates,mcnemar_a_right_b_wrong,mcnemar_a_wrong_b_right,mcnemar_p_value,bal_acc_diff,bal_acc_diff_ci95,macro_f1_diff,macro_f1_diff_ci95
+ham10000_test,cc_msaf_net,msaf_net,learnable colour constancy,129,54,2.9071977252339297e-08,0.008592730676620697,-0.0348 to +0.0583,0.02550543041504283,-0.0127 to +0.0689
+ham10000_test,msaf_net,pt_effnet_cbam,multi-scale gated fusion vs single-scale CBAM,73,106,0.01652517291271674,0.024634309432652324,-0.0314 to +0.0731,-0.016941899791174886,-0.0649 to +0.0327
+ham10000_test,pt_effnet_cbam,pt_effnet_gap,CBAM vs plain GAP head,42,93,1.3469767191590464e-05,-0.05613708961647568,-0.1270 to +0.0146,-0.022533910770399346,-0.0802 to +0.0350
+ham10000_test,cc_msaf_net,pt_effnet_gap,full proposed model vs plain pretrained EfficientNetB0,77,86,0.5310454494607935,-0.022910049507202657,-0.0919 to +0.0540,-0.013970380146531403,-0.0740 to +0.0448
+ham10000_test,cc_msaf_net,pt_densenet121,full proposed model vs pretrained DenseNet121,148,110,0.021069043721956993,-0.014673327080246823,-0.0845 to +0.0494,0.03735446275230436,-0.0216 to +0.0942
+isic2019_external,cc_msaf_net,msaf_net,learnable colour constancy,1418,891,4.070364930917594e-28,0.008225585525656165,-0.0035 to +0.0203,0.013660240003935509,+0.0026 to +0.0248
+isic2019_external,msaf_net,pt_effnet_cbam,multi-scale gated fusion vs single-scale CBAM,1087,1434,5.1354987537844795e-12,0.019456175605361004,+0.0068 to +0.0322,0.011510562710319416,+0.0000 to +0.0238
+isic2019_external,pt_effnet_cbam,pt_effnet_gap,CBAM vs plain GAP head,806,1199,1.600815095382136e-18,-0.044143489567125216,-0.0577 to -0.0315,-0.04003893921316576,-0.0518 to -0.0286
+isic2019_external,cc_msaf_net,pt_effnet_gap,full proposed model vs plain pretrained EfficientNetB0,1237,1450,4.2803991918973056e-05,-0.016461728436108047,-0.0290 to -0.0037,-0.014868136498910833,-0.0251 to -0.0037
+isic2019_external,cc_msaf_net,pt_densenet121,full proposed model vs pretrained DenseNet121,2628,1438,1.0348075025683946e-78,-0.008426235266535798,-0.0277 to +0.0104,0.04804988538464472,+0.0322 to +0.0628

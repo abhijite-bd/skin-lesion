@@ -1,0 +1,25 @@
+{
+  "effb0_224": {
+    "status": "complete",
+    "train_seconds": 893.9,
+    "epochs_run": 14,
+    "batch_size_used": 32,
+    "best_val_loss": 0.542509913444519
+  },
+  "effb0_320": {
+    "status": "complete",
+    "train_seconds": 1451.2,
+    "epochs_run": 14,
+    "batch_size_used": 32,
+    "best_val_loss": 0.5295680165290833
+  },
+  "effb0_384": {
+    "status": "error: InternalError()"
+  },
+  "effb0_448": {
+    "status": "error: InternalError()"
+  },
+  "effb3_300": {
+    "status": "error: InternalError()"
+  }
+}

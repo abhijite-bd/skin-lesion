@@ -1,0 +1,61 @@
+resolution,source,model,n_images,accuracy,balanced_accuracy,macro_f1
+32,BCN,cnn_se_sk,11982,0.3988,0.235,0.2121
+32,BCN,mobilenetv3_se,11982,0.3706,0.2222,0.1972
+32,BCN,efficientnet_cbam,11982,0.3751,0.2019,0.1892
+32,BCN,soft_voting,11982,0.3911,0.2181,0.1957
+32,BCN,stacking_ensemble,11982,0.3893,0.2479,0.2195
+32,MSK (downsampled),cnn_se_sk,2074,0.5492,0.3534,0.1623
+32,MSK (downsampled),mobilenetv3_se,2074,0.4995,0.3561,0.1654
+32,MSK (downsampled),efficientnet_cbam,2074,0.4335,0.2725,0.1328
+32,MSK (downsampled),soft_voting,2074,0.5313,0.3368,0.1548
+32,MSK (downsampled),stacking_ensemble,2074,0.4658,0.3172,0.1552
+32,MSK4,cnn_se_sk,3,0.0,0.0,0.0
+32,MSK4,mobilenetv3_se,3,0.0,0.0,0.0
+32,MSK4,efficientnet_cbam,3,0.0,0.0,0.0
+32,MSK4,soft_voting,3,0.0,0.0,0.0
+32,MSK4,stacking_ensemble,3,0.0,0.0,0.0
+32,unknown,cnn_se_sk,826,0.6985,0.3146,0.135
+32,unknown,mobilenetv3_se,826,0.6574,0.6409,0.1441
+32,unknown,efficientnet_cbam,826,0.6392,0.2976,0.1366
+32,unknown,soft_voting,826,0.7022,0.3175,0.1368
+32,unknown,stacking_ensemble,826,0.655,0.3057,0.1383
+64,BCN,cnn_se_sk,11982,0.3827,0.2417,0.216
+64,BCN,mobilenetv3_se,11982,0.3417,0.2231,0.2064
+64,BCN,efficientnet_cbam,11982,0.3593,0.2373,0.2128
+64,BCN,soft_voting,11982,0.3783,0.2327,0.206
+64,BCN,stacking_ensemble,11982,0.3782,0.2649,0.2339
+64,MSK (downsampled),cnn_se_sk,2074,0.5487,0.3474,0.1582
+64,MSK (downsampled),mobilenetv3_se,2074,0.4311,0.3135,0.1522
+64,MSK (downsampled),efficientnet_cbam,2074,0.4041,0.3225,0.15
+64,MSK (downsampled),soft_voting,2074,0.5231,0.349,0.1625
+64,MSK (downsampled),stacking_ensemble,2074,0.4518,0.3148,0.1545
+64,MSK4,cnn_se_sk,3,0.0,0.0,0.0
+64,MSK4,mobilenetv3_se,3,0.6667,0.75,0.2381
+64,MSK4,efficientnet_cbam,3,0.0,0.0,0.0
+64,MSK4,soft_voting,3,0.0,0.0,0.0
+64,MSK4,stacking_ensemble,3,0.3333,0.25,0.0952
+64,unknown,cnn_se_sk,826,0.7058,0.3218,0.1398
+64,unknown,mobilenetv3_se,826,0.6392,0.3127,0.1454
+64,unknown,efficientnet_cbam,826,0.5133,0.6207,0.139
+64,unknown,soft_voting,826,0.6949,0.324,0.1439
+64,unknown,stacking_ensemble,826,0.6477,0.3135,0.1444
+96,BCN,cnn_se_sk,11982,0.3797,0.243,0.2216
+96,BCN,mobilenetv3_se,11982,0.3405,0.2279,0.199
+96,BCN,efficientnet_cbam,11982,0.3928,0.2146,0.1997
+96,BCN,soft_voting,11982,0.3782,0.2259,0.2025
+96,BCN,stacking_ensemble,11982,0.3751,0.253,0.2269
+96,MSK (downsampled),cnn_se_sk,2074,0.5333,0.348,0.1601
+96,MSK (downsampled),mobilenetv3_se,2074,0.5203,0.3557,0.166
+96,MSK (downsampled),efficientnet_cbam,2074,0.5111,0.3187,0.1445
+96,MSK (downsampled),soft_voting,2074,0.5477,0.3471,0.1568
+96,MSK (downsampled),stacking_ensemble,2074,0.5,0.3315,0.1568
+96,MSK4,cnn_se_sk,3,0.0,0.0,0.0
+96,MSK4,mobilenetv3_se,3,0.0,0.0,0.0
+96,MSK4,efficientnet_cbam,3,0.0,0.0,0.0
+96,MSK4,soft_voting,3,0.0,0.0,0.0
+96,MSK4,stacking_ensemble,3,0.0,0.0,0.0
+96,unknown,cnn_se_sk,826,0.7058,0.33,0.146
+96,unknown,mobilenetv3_se,826,0.6731,0.3093,0.138
+96,unknown,efficientnet_cbam,826,0.6864,0.3149,0.1382
+96,unknown,soft_voting,826,0.7131,0.3249,0.1406
+96,unknown,stacking_ensemble,826,0.6925,0.3216,0.1433
