@@ -2,7 +2,7 @@
 
 Code, frozen study protocol and result tables for the manuscript
 
-> **Does Architectural Complexity Help Under Distribution Shift? A Leakage-Controlled, Externally Validated Evaluation of Attention, Ensembles, Colour Constancy and Input Resolution for Dermoscopic Skin-Lesion Classification**
+> **A Leakage-Controlled Evaluation of Deep Learning Architectures for Dermoscopic Skin Lesion Classification with External Validation on ISIC 2019**
 > A. D. Barman, K. R. Roy, T. Sultana, A. K. Mandal, P. Bhowmik (submitted).
 
 ## What is in this repository
@@ -13,7 +13,7 @@ Code, frozen study protocol and result tables for the manuscript
 | `notebooks/2_pretrained_ablation/` | ImageNet-pretrained EfficientNetB0/DenseNet121 at 224 px and the CC-MSAF-Net ablation chain: hold-out (`Novel_Main`) and 5-fold CV (`Novel_CV`) |
 | `notebooks/3_resolution_foundation/` | Pre-registered resolution/backbone study with TTA, calibration, Grad-CAM lesion-focus, deletion test and duplicate audit (`Resolution_Study`); MONET foundation-model linear probe + concept audit (`MONET_Baseline`); 5-fold CV of the selected configuration (`CV448`) |
 | `notebooks/4_external/` | External evaluation of the from-scratch models on ISIC 2019 (non-HAM) images (`External_ISIC2019`) |
-| `results/` | Summary tables (CSV/JSON) of every completed run, split/fold assignments, the external image list and the leakage audit |
+| `results/` | Summary tables (CSV/JSON) of every completed run (incl. `resolution_study_cv448/`), split/fold assignments, the external image list and the leakage audit |
 
 ## Data (not redistributed)
 * **HAM10000** — Tschandl et al., *Scientific Data* 5:180161 (2018). Kaggle: "Skin Cancer MNIST: HAM10000".
@@ -56,3 +56,8 @@ Please cite the manuscript (details to be added on publication). Repository: htt
 
 ## Licence
 Code: MIT (see `LICENSE`). Result tables: CC BY 4.0. Datasets: see the original sources.
+
+## Figures and diagrams
+
+- `figures/diagrams/study_design.drawio`, `figures/diagrams/cc_msaf_net.drawio`: editable draw.io sources of the study-design and CC-MSAF-Net diagrams (open with https://app.diagrams.net).
+- `figures/paper/`: figures of the manuscript generated from the result files in `results/`.

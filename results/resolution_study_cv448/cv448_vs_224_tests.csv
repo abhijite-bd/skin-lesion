@@ -1,0 +1,11 @@
+eval_set,metric,mean_448,mean_224,diff,folds_448_better,t_p,wil_p
+ham10000_cv_test,accuracy,0.7454,0.7775,-0.0321,2.0,0.1388,0.3125
+ham10000_cv_test,balanced_accuracy,0.608,0.681,-0.0731,0.0,0.01,0.0625
+ham10000_cv_test,macro_f1,0.5882,0.6586,-0.0704,0.0,0.0143,0.0625
+ham10000_cv_test,recall_mel,0.3065,0.5602,-0.2537,0.0,0.0045,0.0625
+isic2019_external,accuracy,0.526,0.5037,0.0223,4.0,0.097,0.1875
+isic2019_external,balanced_accuracy,0.3616,0.3946,-0.0329,0.0,0.0185,0.0625
+isic2019_external,macro_f1,0.3369,0.3729,-0.036,0.0,0.0175,0.0625
+isic2019_external,recall_mel,0.2613,0.5346,-0.2733,0.0,0.0078,0.0625
+ham10000_cv_test,pooled McNemar (448 right/224 wrong vs reverse),813.0,1133.0,,,4.2488696583957843e-13,
+isic2019_external,pooled McNemar (448 right/224 wrong vs reverse),12022.0,10361.0,,,1.2459472497329374e-28,

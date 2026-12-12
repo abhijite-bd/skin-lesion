@@ -1,0 +1,2 @@
+config,params_M,input_size,latency_ms_per_img_batch1,throughput_img_per_s_batch32,hardware
+effb0_448,4.059,448,11.207,88.7,"Tesla T4 (x2 available, 1 used); TensorFlow 2.21.0; policy mixed_float16"
