@@ -1,0 +1,7 @@
+run,split_type,seed,n_train,n_val,n_test,test_images_leaked,test_images_clean,lesions_train&test,lesions_train&val,lesions_val&test
+lesion_s42,lesion,42,7145,1429,1441,0,1441,0,0,0
+image_s42,image,42,7145,1429,1441,585,856,485,474,105
+lesion_s7,lesion,7,7148,1463,1404,0,1404,0,0,0
+image_s7,image,7,7148,1463,1404,609,795,505,481,131
+lesion_s2026,lesion,2026,7170,1419,1426,0,1426,0,0,0
+image_s2026,image,2026,7170,1419,1426,546,880,450,487,123

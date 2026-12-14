@@ -1,0 +1,20 @@
+{
+  "isic2019_total": 25331,
+  "excluded_in_ham10000": 10015,
+  "eligible_images_primary_no_scc": 14885,
+  "label_counts": {
+    "NV": 6170,
+    "MEL": 3409,
+    "BCC": 2809,
+    "BKL": 1525,
+    "AK": 737,
+    "DF": 124,
+    "VASC": 111
+  },
+  "source_counts": {
+    "BCN": 11982,
+    "MSK (downsampled)": 2074,
+    "unknown": 826,
+    "MSK4": 3
+  }
+}

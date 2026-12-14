@@ -1,0 +1,10 @@
+,,balanced_accuracy,balanced_accuracy,balanced_accuracy,macro_f1,macro_f1,macro_f1,accuracy,accuracy,accuracy
+,,mean,std,count,mean,std,count,mean,std,count
+split_type,eval_set,,,,,,,,,
+image,ham10000_test_all,0.785,0.0495,3,0.7691,0.0518,3,0.84,0.024,3
+image,ham10000_test_clean,0.7606,0.0548,3,0.7334,0.0696,3,0.8936,0.0256,3
+image,ham10000_test_leaked,0.7929,0.042,3,0.7762,0.0396,3,0.7623,0.0242,3
+image,isic2019_external,0.4127,0.0091,3,0.3893,0.0008,3,0.5355,0.0128,3
+lesion,ham10000_test_all,0.6811,0.0177,3,0.6447,0.0261,3,0.7769,0.0269,3
+lesion,ham10000_test_clean,0.6811,0.0177,3,0.6447,0.0261,3,0.7769,0.0269,3
+lesion,isic2019_external,0.4035,0.0089,3,0.3686,0.0235,3,0.5099,0.043,3

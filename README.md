@@ -2,7 +2,7 @@
 
 Code, frozen study protocol and result tables for the manuscript
 
-> **A Leakage-Controlled Evaluation of Deep Learning Architectures for Dermoscopic Skin Lesion Classification with External Validation on ISIC 2019**
+> **A Leakage-Controlled Evaluation of Deep Learning Models for Dermoscopic Skin Lesion Classification on HAM10000 with External Validation on ISIC 2019**
 > A. D. Barman, K. R. Roy, T. Sultana, A. K. Mandal, P. Bhowmik (submitted).
 
 ## What is in this repository
@@ -13,7 +13,8 @@ Code, frozen study protocol and result tables for the manuscript
 | `notebooks/2_pretrained_ablation/` | ImageNet-pretrained EfficientNetB0/DenseNet121 at 224 px and the CC-MSAF-Net ablation chain: hold-out (`Novel_Main`) and 5-fold CV (`Novel_CV`) |
 | `notebooks/3_resolution_foundation/` | Pre-registered resolution/backbone study with TTA, calibration, Grad-CAM lesion-focus, deletion test and duplicate audit (`Resolution_Study`); MONET foundation-model linear probe + concept audit (`MONET_Baseline`); 5-fold CV of the selected configuration (`CV448`) |
 | `notebooks/4_external/` | External evaluation of the from-scratch models on ISIC 2019 (non-HAM) images (`External_ISIC2019`) |
-| `results/` | Summary tables (CSV/JSON) of every completed run (incl. `resolution_study_cv448/`), split/fold assignments, the external image list and the leakage audit |
+| `notebooks/5_revision/` | Revision experiments: the same EfficientNetB0 trained on an image-level vs a lesion-level split, three seeds (`Leakage_Experiment`); Grad-CAM, Grad-CAM++, Integrated Gradients, LIME and SHAP compared on lesion focus, pointing, deletion and a model-randomisation sanity check (`XAI_Comparison`) |
+| `results/` | Summary tables (CSV/JSON) of every completed run (incl. `resolution_study_cv448/`), split/fold assignments, the external image list, the leakage audit, and the revision outputs (`revision_leakage/`, `revision_xai/`) with per-image predictions |
 
 ## Data (not redistributed)
 * **HAM10000** — Tschandl et al., *Scientific Data* 5:180161 (2018). Kaggle: "Skin Cancer MNIST: HAM10000".
@@ -43,6 +44,8 @@ Each notebook is self-contained and finds its inputs under `/kaggle/input`. Turn
 | 8 | `3_resolution_foundation/HAM10000_Resolution_Study` | HAM10000, ISIC 2019, lesion masks | 3.9 h |
 | 9 | `3_resolution_foundation/HAM10000_MONET_Baseline` | HAM10000, ISIC 2019 | 0.2 h |
 | 10 | `3_resolution_foundation/HAM10000_CV448` | HAM10000, ISIC 2019, lesion masks | ~1.3 h per fold |
+| 11 | `5_revision/HAM10000_Leakage_Experiment` | HAM10000, ISIC 2019 | |
+| 12 | `5_revision/HAM10000_XAI_Comparison` | HAM10000, lesion masks | |
 
 Every notebook has a `SKIN_SMOKE_TEST=1` hook (environment variable) that runs the full pipeline on tiny settings for testing.
 

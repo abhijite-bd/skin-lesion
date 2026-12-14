@@ -1,0 +1,13 @@
+seed,eval_set,image,lesion,image_minus_lesion
+7,ham10000_test_all,0.7908,0.6723,0.1185
+7,ham10000_test_clean,0.7736,0.6723,0.1013
+7,ham10000_test_leaked,0.787,,
+7,isic2019_external,0.4111,0.4123,-0.0012
+42,ham10000_test_all,0.8313,0.7015,0.1298
+42,ham10000_test_clean,0.8078,0.7015,0.1063
+42,ham10000_test_leaked,0.8375,,
+42,isic2019_external,0.4045,0.3945,0.01
+2026,ham10000_test_all,0.7328,0.6695,0.0633
+2026,ham10000_test_clean,0.7005,0.6695,0.031
+2026,ham10000_test_leaked,0.7542,,
+2026,isic2019_external,0.4224,0.4036,0.0188
